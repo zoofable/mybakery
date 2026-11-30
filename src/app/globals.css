@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+:root {
+  --pink: #FFE4EC;
+  --pink-dark: #FFB6C9;
+  --peach: #FFDAB9;
+  --peach-dark: #FFB88C;
+  --cream: #FFF8F0;
+  --vanilla: #FDF5E6;
+  --brown: #8B6F5E;
+  --brown-dark: #6B4F3E;
+  --text: #4A3728;
+  --text-light: #8B7B6B;
+  --white: #FFFFFF;
+}
+
+@theme inline {
+  --color-pink: var(--pink);
+  --color-pink-dark: var(--pink-dark);
+  --color-peach: var(--peach);
+  --color-peach-dark: var(--peach-dark);
+  --color-cream: var(--cream);
+  --color-vanilla: var(--vanilla);
+  --color-brown: var(--brown);
+  --color-brown-dark: var(--brown-dark);
+  --color-text: var(--text);
+  --color-text-light: var(--text-light);
+  --font-display: var(--font-fredoka);
+  --font-body: var(--font-nunito);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--pink-dark) var(--cream);
+}
+
+html {
+  scroll-behavior: auto;
+}
+
+body {
+  background: var(--cream);
+  color: var(--text);
+  font-family: var(--font-nunito), system-ui, sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-fredoka), system-ui, sans-serif;
+}
+
+::selection {
+  background: var(--pink-dark);
+  color: var(--brown-dark);
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.safe-area-pb {
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
