@@ -18,7 +18,7 @@ const nunito = Nunito({
 });
 
 export const metadata: Metadata = {
-  title: "icecreamfish | Dreamy Handcrafted Bakery",
+  title: "honeybun | Dreamy Handcrafted Bakery",
   description: "Handcrafted cakes, cupcakes, cookies, ice cream & pastries. Every bite is a little piece of happiness.",
 };
 

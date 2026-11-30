@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { motion, useReducedMotion } from "framer-motion";
 import { useCartStore } from "@/store/cart";
-import FishMascot from "@/components/FishMascot";
+import BakeryIcon from "@/components/BakeryIcon";
 
 export default function CartPage() {
   const { items, removeItem, updateQuantity, subtotal } = useCartStore();
@@ -13,7 +13,7 @@ export default function CartPage() {
     return (
       <div className="min-h-screen bg-cream flex items-center justify-center">
         <div className="text-center">
-          <FishMascot size={100} className="mx-auto mb-6 opacity-50" />
+          <BakeryIcon size={100} variant="cake" className="mx-auto mb-6 opacity-50" />
           <h1 className="font-display text-4xl font-bold text-brown-dark mb-4">Your cart is empty</h1>
           <p className="text-text-light mb-8">Looks like you haven&apos;t added any sweet treats yet!</p>
           <Link href="/shop" className="inline-flex items-center gap-2 bg-pink-dark text-white px-8 py-4 rounded-full font-display font-semibold text-lg hover:bg-peach-dark transition-colors shadow-lg">

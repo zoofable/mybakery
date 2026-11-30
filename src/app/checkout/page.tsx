@@ -4,7 +4,7 @@ import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { useCartStore } from "@/store/cart";
 import Link from "next/link";
-import FishMascot from "@/components/FishMascot";
+import BakeryIcon from "@/components/BakeryIcon";
 
 interface FormData {
   firstName: string;
@@ -37,7 +37,7 @@ export default function CheckoutPage() {
     return (
       <div className="min-h-screen bg-cream flex items-center justify-center">
         <div className="text-center">
-          <FishMascot size={80} className="mx-auto mb-4 opacity-50" />
+          <BakeryIcon size={80} variant="cake" className="mx-auto mb-4 opacity-50" />
           <h1 className="font-display text-3xl font-bold text-brown-dark mb-2">Nothing to checkout</h1>
           <Link href="/shop" className="text-pink-dark font-semibold hover:text-peach-dark">Go Shopping</Link>
         </div>

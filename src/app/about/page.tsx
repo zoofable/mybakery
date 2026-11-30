@@ -1,7 +1,7 @@
 "use client";
 
 import { motion, useReducedMotion } from "framer-motion";
-import FishMascot from "@/components/FishMascot";
+import BakeryIcon from "@/components/BakeryIcon";
 
 export default function AboutPage() {
   const reduced = useReducedMotion();
@@ -27,7 +27,7 @@ export default function AboutPage() {
         >
           <div className="relative flex-shrink-0">
             <div className="w-48 h-48 rounded-full bg-pink/40 flex items-center justify-center">
-              <FishMascot size={120} />
+              <BakeryIcon size={120} variant="cake" />
             </div>
             <motion.div
               className="absolute -top-2 -right-2 w-12 h-12 rounded-full bg-peach/60"
@@ -36,12 +36,12 @@ export default function AboutPage() {
             />
           </div>
           <div>
-            <h2 className="font-display text-3xl font-bold text-brown-dark mb-4">Meet Fishy</h2>
+            <h2 className="font-display text-3xl font-bold text-brown-dark mb-4">Our Heart & Soul</h2>
             <p className="text-text-light leading-relaxed">
-              Fishy is our beloved mascot — a cream-pink fish who swims through sugar and dreams.
-              Legend has it, our founder spotted a fish-shaped cloud while baking her first cake, and knew
-              it was a sign. Fishy has been our lucky charm ever since, watching over every batch
-              and making sure each treat is nothing short of perfect.
+              At honeybun, every treat starts with a simple idea: baking should bring joy.
+              From the first whisk of batter to the last sprinkle on top, we pour heart into
+              everything we make. Our kitchen smells like vanilla and happiness — and we wouldn&apos;t
+              have it any other way.
             </p>
           </div>
         </motion.div>
@@ -61,7 +61,7 @@ export default function AboutPage() {
                 pink food coloring, our founder started sharing treats with friends and neighbors.
               </p>
               <p className="text-text-light leading-relaxed">
-                Word spread fast. What was once a weekend hobby became a full-time passion. By 2020, icecreamfish
+                Word spread fast. What was once a weekend hobby became a full-time passion. By 2020, honeybun
                 had its first real kitchen. By 2021, we opened our doors to the world. Today, we bake hundreds of
                 treats daily — each one still made by hand, with the same care and love as that very first cake.
               </p>
@@ -97,12 +97,12 @@ export default function AboutPage() {
             <h2 className="font-display text-3xl font-bold text-brown-dark mb-6">The Team</h2>
             <div className="bg-white rounded-3xl p-8 shadow-sm">
               <p className="text-text-light leading-relaxed mb-4">
-                Behind every icecreamfish treat is a team of passionate bakers, decorators, and dreamers. From our
+                Behind every honeybun treat is a team of passionate bakers, decorators, and dreamers. From our
                 head pastry chef who trained in Paris to our delivery drivers who handle each box like a treasure —
                 everyone here shares the same mission: to make your day a little sweeter.
               </p>
               <p className="text-text-light leading-relaxed">
-                We&apos;re a small but mighty team, and we treat each other like family. When you order from icecreamfish,
+                We&apos;re a small but mighty team, and we treat each other like family. When you order from honeybun,
                 you&apos;re not just a customer — you&apos;re part of our story.
               </p>
             </div>

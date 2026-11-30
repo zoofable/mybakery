@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { useCartStore } from "@/store/cart";
-import FishMascot from "./FishMascot";
+import BakeryIcon from "./BakeryIcon";
 
 const links = [
   { href: "/", label: "Home" },
@@ -47,8 +47,8 @@ export default function Navbar() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex h-16 items-center justify-between">
             <Link href="/" className="flex items-center gap-2 group">
-              <FishMascot size={36} className="transition-transform group-hover:scale-110" />
-              <span className="font-display text-xl font-bold text-brown-dark">icecreamfish</span>
+              <BakeryIcon size={36} variant="cupcake" className="transition-transform group-hover:scale-110" />
+              <span className="font-display text-xl font-bold text-brown-dark">honeybun</span>
             </Link>
 
             <div className="hidden md:flex items-center gap-6">

@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
-import FishMascot from "@/components/FishMascot";
+import BakeryIcon from "@/components/BakeryIcon";
 
 export default function ContactPage() {
   const reduced = useReducedMotion();
@@ -49,7 +49,7 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <h3 className="font-display font-semibold text-brown-dark">Email</h3>
-                    <p className="text-text-light text-sm">hello@icecreamfish.com</p>
+                    <p className="text-text-light text-sm">hello@honeybun.com</p>
                   </div>
                 </div>
               </div>
@@ -94,7 +94,7 @@ export default function ContactPage() {
                 allowFullScreen
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                title="icecreamfish bakery location"
+                title="honeybun bakery location"
               />
             </div>
           </div>
@@ -108,7 +108,7 @@ export default function ContactPage() {
                   animate={{ opacity: 1, scale: 1 }}
                   className="text-center py-8"
                 >
-                  <FishMascot size={80} className="mx-auto mb-4" />
+                  <BakeryIcon size={80} variant="cupcake" className="mx-auto mb-4" />
                   <h2 className="font-display text-2xl font-bold text-brown-dark mb-2">Message Sent!</h2>
                   <p className="text-text-light">We&apos;ll get back to you within 24 hours.</p>
                 </motion.div>

@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
-import FishMascot from "@/components/FishMascot";
+import BakeryIcon from "@/components/BakeryIcon";
 
 export default function CustomOrdersPage() {
   const reduced = useReducedMotion();
@@ -30,7 +30,7 @@ export default function CustomOrdersPage() {
           animate={{ opacity: 1, scale: 1 }}
           className="bg-white rounded-3xl p-8 sm:p-12 shadow-lg max-w-lg w-full text-center"
         >
-          <FishMascot size={80} className="mx-auto mb-4" />
+          <BakeryIcon size={80} variant="cupcake" className="mx-auto mb-4" />
           <h2 className="font-display text-3xl font-bold text-brown-dark mb-4">Request Received!</h2>
           <p className="text-text-light leading-relaxed">
             Thank you for your custom order request! Our team will review your details and get back to you within 24 hours.

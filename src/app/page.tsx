@@ -5,7 +5,7 @@ import { motion, useScroll, useTransform, useSpring, useReducedMotion, useMotion
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Link from "next/link";
-import FishMascot from "@/components/FishMascot";
+import BakeryIcon from "@/components/BakeryIcon";
 import ProductCard from "@/components/ProductCard";
 import { products, testimonials } from "@/data/products";
 
@@ -36,16 +36,16 @@ function Hero() {
       {!reduced && (
         <div className="hidden sm:block">
           <motion.div className="absolute top-20 left-[10%]" style={{ x: springX, y: springY }} animate={{ y: [0, -15, 0] }} transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}>
-            <FishMascot size={80} className="opacity-60" />
+            <BakeryIcon size={80} variant="cupcake" className="opacity-60" />
           </motion.div>
           <motion.div className="absolute top-40 right-[15%]" animate={{ y: [0, 10, 0], rotate: [0, 5, 0] }} transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}>
-            <div className="w-16 h-16 rounded-full bg-peach/60" />
+            <BakeryIcon size={60} variant="cookie" className="opacity-50" />
           </motion.div>
           <motion.div className="absolute bottom-32 left-[20%]" animate={{ y: [0, -20, 0] }} transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}>
-            <div className="w-10 h-10 rounded-full bg-pink-dark/30" />
+            <BakeryIcon size={50} variant="croissant" className="opacity-40" />
           </motion.div>
           <motion.div className="absolute bottom-40 right-[25%]" animate={{ y: [0, 15, 0], rotate: [0, -10, 0] }} transition={{ duration: 3.5, repeat: Infinity, ease: "easeInOut" }}>
-            <FishMascot size={50} className="opacity-40" />
+            <BakeryIcon size={50} variant="heart" className="opacity-40" />
           </motion.div>
         </div>
       )}
@@ -60,7 +60,7 @@ function Hero() {
           <div className="absolute inset-0 rounded-full bg-gradient-to-br from-pink-dark to-peach shadow-2xl" />
           <motion.div className="absolute inset-6 rounded-full bg-gradient-to-tr from-peach to-pink" animate={reduced ? {} : { rotate: 360 }} transition={{ duration: 20, repeat: Infinity, ease: "linear" }} />
           <div className="absolute inset-0 flex items-center justify-center">
-            <FishMascot size={120} />
+            <BakeryIcon size={120} variant="cake" />
           </div>
           <div className="absolute top-8 left-12 w-16 h-8 rounded-full bg-white/30 blur-sm rotate-[-30deg]" />
         </div>
@@ -74,7 +74,7 @@ function Hero() {
           className="max-w-xl"
         >
           <motion.div initial={{ opacity: 0, scale: 0.8 }} animate={{ opacity: 1, scale: 1 }} transition={{ delay: 0.2 }} className="inline-flex items-center gap-2 bg-white/60 backdrop-blur-sm rounded-full px-4 py-2 mb-6">
-            <FishMascot size={24} />
+            <BakeryIcon size={24} variant="heart" />
             <span className="text-sm font-semibold text-brown-dark">Handcrafted with love</span>
           </motion.div>
           <h1 className="font-display text-5xl sm:text-6xl lg:text-7xl font-bold text-brown-dark leading-tight mb-6">
@@ -114,7 +114,7 @@ function ScrollIntro() {
       tl.from(".intro-title", { opacity: 0, y: 80, duration: 1 })
         .from(".intro-sub", { opacity: 0, y: 60, duration: 1 }, "-=0.5")
         .from(".intro-cards > *", { opacity: 0, y: 40, stagger: 0.2, duration: 0.8 }, "-=0.3")
-        .from(".intro-fish", { opacity: 0, scale: 0.5, rotation: -20, duration: 1 }, "-=1");
+        .from(".intro-deco", { opacity: 0, scale: 0.5, rotation: -20, duration: 1 }, "-=1");
     }, ref);
     return () => ctx.revert();
   }, [reduced]);
@@ -123,7 +123,7 @@ function ScrollIntro() {
     return (
       <section className="py-20 bg-gradient-to-b from-cream to-white">
         <div className="mx-auto max-w-7xl px-4 text-center">
-          <h2 className="font-display text-4xl font-bold text-brown-dark mb-4">Why icecreamfish?</h2>
+          <h2 className="font-display text-4xl font-bold text-brown-dark mb-4">Why honeybun?</h2>
           <p className="text-lg text-text-light mb-10 max-w-2xl mx-auto">Every treat is a tiny piece of art — baked fresh, decorated by hand, and made to put a smile on your face.</p>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
             {[
@@ -142,7 +142,7 @@ function ScrollIntro() {
   return (
     <section ref={ref} className="relative min-h-screen bg-gradient-to-b from-cream to-white flex items-center overflow-hidden">
       <div className="mx-auto max-w-7xl px-4 text-center w-full relative">
-        <h2 className="intro-title font-display text-4xl sm:text-5xl font-bold text-brown-dark mb-4">Why icecreamfish?</h2>
+        <h2 className="intro-title font-display text-4xl sm:text-5xl font-bold text-brown-dark mb-4">Why honeybun?</h2>
         <p className="intro-sub text-lg text-text-light mb-12 max-w-2xl mx-auto">Every treat is a tiny piece of art — baked fresh, decorated by hand, and made to put a smile on your face.</p>
         <div className="intro-cards grid grid-cols-1 sm:grid-cols-3 gap-6">
           {[
@@ -157,8 +157,8 @@ function ScrollIntro() {
             </div>
           ))}
         </div>
-        <div className="intro-fish absolute -bottom-10 right-10">
-          <FishMascot size={100} className="opacity-50" />
+        <div className="intro-deco absolute -bottom-10 right-10">
+          <BakeryIcon size={100} variant="whisk" className="opacity-50" />
         </div>
       </div>
     </section>
@@ -274,9 +274,9 @@ function StoryStrip() {
           <div className="relative">
             <motion.div style={reduced ? {} : { y: y1 }} className="relative z-10">
               <div className="bg-white rounded-3xl p-8 shadow-sm">
-                <FishMascot size={80} className="mb-4" />
-                <h3 className="font-display text-2xl font-bold text-brown-dark mb-2">Meet Fishy!</h3>
-                <p className="text-text-light leading-relaxed">Our little cream-pink mascot who oversees every batch. Fishy makes sure every treat meets our ridiculously high standards of cuteness and deliciousness.</p>
+                <BakeryIcon size={80} variant="cupcake" className="mb-4" />
+                <h3 className="font-display text-2xl font-bold text-brown-dark mb-2">Baked with Heart</h3>
+                <p className="text-text-light leading-relaxed">Every morning our bakers arrive before dawn, rolling dough and piping frosting with care. Each treat meets our ridiculously high standards of cuteness and deliciousness.</p>
               </div>
             </motion.div>
             <motion.div style={reduced ? {} : { y: y2 }} className="absolute -top-6 -right-6 w-32 h-32 bg-peach/40 rounded-full blur-xl" />
@@ -335,7 +335,7 @@ function NewsletterCTA() {
   return (
     <section className="py-20 bg-gradient-to-b from-cream to-pink/30">
       <div className="mx-auto max-w-2xl px-4 text-center">
-        <FishMascot size={60} className="mx-auto mb-4" />
+        <BakeryIcon size={60} variant="heart" className="mx-auto mb-4" />
         <h2 className="font-display text-4xl font-bold text-brown-dark mb-4">Stay Sweet!</h2>
         <p className="text-text-light mb-8">Subscribe for exclusive offers, new flavor drops, and a free treat on your birthday!</p>
         <form onSubmit={(e) => e.preventDefault()} className="flex flex-col sm:flex-row gap-3 max-w-md mx-auto">

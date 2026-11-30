@@ -3,7 +3,7 @@
 import { useSearchParams } from "next/navigation";
 import { motion, useReducedMotion } from "framer-motion";
 import Link from "next/link";
-import FishMascot from "@/components/FishMascot";
+import BakeryIcon from "@/components/BakeryIcon";
 
 export default function OrderConfirmation() {
   const searchParams = useSearchParams();
@@ -29,7 +29,7 @@ export default function OrderConfirmation() {
             transition={{ duration: 1.5, repeat: Infinity, ease: "easeInOut" }}
           />
           <div className="absolute inset-0 flex items-center justify-center">
-            <FishMascot size={80} />
+            <BakeryIcon size={80} variant="cupcake" />
           </div>
 
           {!reduced && [0, 1, 2, 3, 4, 5].map((i) => (

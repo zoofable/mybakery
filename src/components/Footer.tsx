@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
-import FishMascot from "./FishMascot";
+import BakeryIcon from "./BakeryIcon";
 
 export default function Footer() {
   const [year, setYear] = useState<number | null>(null);
@@ -28,8 +28,8 @@ export default function Footer() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
             <div>
               <div className="flex items-center gap-2 mb-4">
-                <FishMascot size={32} />
-                <span className="font-display text-lg font-bold text-brown-dark">icecreamfish</span>
+                <BakeryIcon size={32} variant="cupcake" />
+                <span className="font-display text-lg font-bold text-brown-dark">honeybun</span>
               </div>
               <p className="text-sm text-text-light leading-relaxed">
                 Handcrafted treats made with love. Every bite is a little piece of happiness.
@@ -83,9 +83,9 @@ export default function Footer() {
           </div>
 
           <div className="border-t border-pink-dark/20 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-            <p className="text-xs text-text-light">&copy; {year ?? ""} icecreamfish. All rights reserved.</p>
+            <p className="text-xs text-text-light">&copy; {year ?? ""} honeybun. All rights reserved.</p>
             <div className="flex items-center gap-4">
-              <FishMascot size={20} className="opacity-40" />
+              <BakeryIcon size={20} variant="heart" className="opacity-40" />
               <span className="text-xs text-text-light">Made with love & sprinkles</span>
             </div>
           </div>

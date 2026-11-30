@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
 import { faqs } from "@/data/products";
-import FishMascot from "@/components/FishMascot";
+import BakeryIcon from "@/components/BakeryIcon";
 import Link from "next/link";
 
 function AccordionItem({ faq, isOpen, toggle }: { faq: { q: string; a: string }; isOpen: boolean; toggle: () => void }) {
@@ -72,7 +72,7 @@ export default function FAQPage() {
         </div>
 
         <div className="bg-white rounded-3xl p-8 shadow-sm text-center">
-          <FishMascot size={60} className="mx-auto mb-4" />
+          <BakeryIcon size={60} variant="cookie" className="mx-auto mb-4" />
           <h2 className="font-display text-2xl font-bold text-brown-dark mb-2">Still have questions?</h2>
           <p className="text-text-light mb-6">Can&apos;t find what you&apos;re looking for? We&apos;re here to help!</p>
           <Link

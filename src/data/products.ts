@@ -132,14 +132,14 @@ export const products: Product[] = [
     image: "https://placehold.co/600x600/FFE6D1/B07B52?text=Choco+Chip",
   },
   {
-    id: "cookie-fishy-shortbread",
-    name: "Fishy Shortbread",
+    id: "cookie-honeybun-shortbread",
+    name: "honeybun Shortbread",
     category: "cookies",
     basePrice: 110,
-    description: "Our mascot in cookie form — cute little vanilla fish!",
+    description: "Cute little bun-shaped vanilla cookies with a heart stamp on top!",
     bestseller: true,
     sizes: [{ label: "Pack of 6", priceDelta: 0 }, { label: "Pack of 12", priceDelta: 200 }],
-    image: "https://placehold.co/600x600/FFE4EC/FF9EB5?text=Fishy+Shortbread",
+    image: "https://placehold.co/600x600/FFE4EC/FF9EB5?text=honeybun+Shortbread",
   },
 
   // ---------- ICE-CREAM ----------
@@ -213,11 +213,11 @@ export const categories = [
 
 export const testimonials = [
   { name: "Sarah M.", text: "The Strawberry Cloud Cake was absolutely heavenly! Best bakery I've ever ordered from.", rating: 5 },
-  { name: "James L.", text: "My kids went crazy for the Fishy Shortbread. We order them every weekend now!", rating: 5 },
+  { name: "James L.", text: "My kids went crazy for the honeybun Shortbread. We order them every weekend now!", rating: 5 },
   { name: "Emily R.", text: "The custom cake they made for our wedding was a showstopper. Everyone asked where we got it.", rating: 5 },
   { name: "David K.", text: "That Peach Sorbet transported me to a tropical paradise. Incredible flavour!", rating: 5 },
   { name: "Priya S.", text: "Pink Macaron Box is my new obsession. So delicate and flavourful.", rating: 5 },
-  { name: "Alex W.", text: "Best cream puffs I've had outside of Paris. icecreamfish never disappoints!", rating: 5 },
+  { name: "Alex W.", text: "Best cream puffs I've had outside of Paris. honeybun never disappoints!", rating: 5 },
 ];
 
 export const faqs = [

@@ -5,7 +5,7 @@ import { motion, useReducedMotion } from "framer-motion";
 import Link from "next/link";
 import { products } from "@/data/products";
 import { useCartStore } from "@/store/cart";
-import FishMascot from "@/components/FishMascot";
+import BakeryIcon from "@/components/BakeryIcon";
 import ProductCard from "@/components/ProductCard";
 
 export default function ProductDetail({ slug }: { slug: string }) {
@@ -21,7 +21,7 @@ export default function ProductDetail({ slug }: { slug: string }) {
     return (
       <div className="min-h-screen flex items-center justify-center bg-cream">
         <div className="text-center">
-          <FishMascot size={80} className="mx-auto mb-4 opacity-50" />
+          <BakeryIcon size={80} variant="cake" className="mx-auto mb-4 opacity-50" />
           <h1 className="font-display text-3xl font-bold text-brown-dark mb-2">Product not found</h1>
           <Link href="/shop" className="text-pink-dark font-semibold hover:text-peach-dark">Back to Shop</Link>
         </div>
