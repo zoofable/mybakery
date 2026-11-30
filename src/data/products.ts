@@ -28,7 +28,7 @@ export const products: Product[] = [
     bestseller: true,
     flavors: [{ label: "Classic Strawberry", priceDelta: 0 }, { label: "Strawberry-Rose", priceDelta: 60 }],
     sizes: [{ label: "0.5 kg", priceDelta: 0 }, { label: "1 kg", priceDelta: 500 }, { label: "2 kg", priceDelta: 1200 }],
-    image: "https://placehold.co/600x600/FFE4EC/FF9EB5?text=Strawberry+Cloud",
+    image: "https://images.unsplash.com/photo-1587333981056-844f89654004?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5MzU3fDB8MXxzZWFyY2h8MXx8c3RyYXdiZXJyeSUyMGNha2UlMjBwaW5rfGVufDB8Mnx8fDE3OTYwNjMwMzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
   },
   {
     id: "cake-vanilla-bean-dream",
@@ -38,7 +38,7 @@ export const products: Product[] = [
     description: "Real Madagascar vanilla bean sponge with vanilla buttercream.",
     flavors: [{ label: "Vanilla Bean", priceDelta: 0 }, { label: "Vanilla-Caramel", priceDelta: 80 }],
     sizes: [{ label: "0.5 kg", priceDelta: 0 }, { label: "1 kg", priceDelta: 480 }],
-    image: "https://placehold.co/600x600/FFF4E6/F7C59F?text=Vanilla+Bean+Dream",
+    image: "https://images.unsplash.com/photo-1654546518361-eef83e447521?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5MzU3fDB8MXxzZWFyY2h8MXx8dmFuaWxsYSUyMGNha2UlMjBjcmVhbXxlbnwwfDJ8fHwxNzk2MDYzMDM1fDA&ixlib=rb-4.1.0&q=80&w=1080",
   },
   {
     id: "cake-peach-melba",
@@ -48,7 +48,7 @@ export const products: Product[] = [
     description: "Soft peach sponge, raspberry coulis, and vanilla cream.",
     bestseller: true,
     sizes: [{ label: "0.5 kg", priceDelta: 0 }, { label: "1 kg", priceDelta: 520 }],
-    image: "https://placehold.co/600x600/FFE0C7/FFB088?text=Peachy+Melba",
+    image: "https://images.unsplash.com/photo-1570781148825-b9c37b9531e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5MzU3fDB8MXxzZWFyY2h8MXx8cGVhY2glMjBjYWtlJTIwZGVzc2VydHxlbnwwfDJ8fHwxNzk2MDYzMDM2fDA&ixlib=rb-4.1.0&q=80&w=1080",
   },
   {
     id: "cake-choco-blush",
@@ -57,7 +57,7 @@ export const products: Product[] = [
     basePrice: 820,
     description: "Rich chocolate sponge with a blush-pink white-choco drip.",
     sizes: [{ label: "0.5 kg", priceDelta: 0 }, { label: "1 kg", priceDelta: 500 }],
-    image: "https://placehold.co/600x600/FFE4EC/C98B9E?text=Choco+Blush",
+    image: "https://images.unsplash.com/photo-1662687923931-18c60d75b2fe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5MzU3fDB8MXxzZWFyY2h8MXx8Y2hvY29sYXRlJTIwY2FrZSUyMGRyaXB8ZW58MHwyfHx8MTc5NjA2MzAzOHww&ixlib=rb-4.1.0&q=80&w=1080",
   },
 
   // ---------- CUPCAKES ----------
@@ -70,7 +70,7 @@ export const products: Product[] = [
     bestseller: true,
     flavors: [{ label: "Vanilla", priceDelta: 0 }, { label: "Vanilla-Sprinkle", priceDelta: 20 }],
     sizes: [{ label: "Single", priceDelta: 0 }, { label: "Box of 6", priceDelta: 560 }],
-    image: "https://placehold.co/600x600/FFF4E6/F7C59F?text=Vanilla+Swirl",
+    image: "https://images.unsplash.com/photo-1576618148400-f54bed99fcfd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5MzU3fDB8MXxzZWFyY2h8MXx8dmFuaWxsYSUyMGN1cGNha2UlMjBmcm9zdGluZ3xlbnwwfDJ8fHwxNzk2MDYzMDM5fDA&ixlib=rb-4.1.0&q=80&w=1080",
   },
   {
     id: "cupcake-strawberry-kiss",
@@ -79,7 +79,7 @@ export const products: Product[] = [
     basePrice: 130,
     description: "Pink strawberry cupcake with a gooey jam center.",
     sizes: [{ label: "Single", priceDelta: 0 }, { label: "Box of 6", priceDelta: 600 }],
-    image: "https://placehold.co/600x600/FFE4EC/FF9EB5?text=Strawberry+Kiss",
+    image: "https://images.unsplash.com/photo-1710488097527-40f2f1bd173f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5MzU3fDB8MXxzZWFyY2h8MXx8c3RyYXdiZXJyeSUyMGN1cGNha2UlMjBwaW5rfGVufDB8Mnx8fDE3OTYwNjMwNDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
   },
   {
     id: "cupcake-peach-fizz",
@@ -88,7 +88,7 @@ export const products: Product[] = [
     basePrice: 135,
     description: "Peach-infused sponge with a light citrus cream.",
     sizes: [{ label: "Single", priceDelta: 0 }, { label: "Box of 6", priceDelta: 620 }],
-    image: "https://placehold.co/600x600/FFE0C7/FFB088?text=Peach+Fizz",
+    image: "https://images.unsplash.com/photo-1576618148400-f54bed99fcfd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5MzU3fDB8MXxzZWFyY2h8MXx8cGVhY2glMjBjdXBjYWtlfGVufDB8Mnx8fDE3OTYwNjMwNDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
   },
   {
     id: "cupcake-red-velvet",
@@ -98,7 +98,7 @@ export const products: Product[] = [
     description: "Mini red velvet with cream-cheese frosting.",
     bestseller: true,
     sizes: [{ label: "Single", priceDelta: 0 }, { label: "Box of 6", priceDelta: 660 }],
-    image: "https://placehold.co/600x600/FFD9DF/C14B63?text=Red+Velvet",
+    image: "https://images.unsplash.com/photo-1572497594933-422d304a9187?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5MzU3fDB8MXxzZWFyY2h8MXx8cmVkJTIwdmVsdmV0JTIwY3VwY2FrZXxlbnwwfDJ8fHwxNzk2MDYzMDQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
   },
 
   // ---------- COOKIES ----------
@@ -109,7 +109,7 @@ export const products: Product[] = [
     basePrice: 90,
     description: "Buttery heart-shaped shortbread dusted with vanilla sugar.",
     sizes: [{ label: "Pack of 4", priceDelta: 0 }, { label: "Pack of 10", priceDelta: 180 }],
-    image: "https://placehold.co/600x600/FFF4E6/F7C59F?text=Vanilla+Hearts",
+    image: "https://images.unsplash.com/photo-1781229816138-23ee47489eb6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5MzU3fDB8MXxzZWFyY2h8MXx8aGVhcnQlMjBzaGFwZWQlMjBjb29raWVzfGVufDB8Mnx8fDE3OTYwNjMwNDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
   },
   {
     id: "cookie-pink-macaron",
@@ -120,7 +120,7 @@ export const products: Product[] = [
     bestseller: true,
     flavors: [{ label: "Rose", priceDelta: 0 }, { label: "Strawberry", priceDelta: 0 }, { label: "Mixed", priceDelta: 40 }],
     sizes: [{ label: "Box of 6", priceDelta: 0 }, { label: "Box of 12", priceDelta: 300 }],
-    image: "https://placehold.co/600x600/FFE4EC/FF9EB5?text=Pink+Macarons",
+    image: "https://images.unsplash.com/photo-1698599620219-bdcdb0a1863f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5MzU3fDB8MXxzZWFyY2h8MXx8cGluayUyMG1hY2Fyb25zfGVufDB8Mnx8fDE3OTYwNjMwNDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
   },
   {
     id: "cookie-choco-chip",
@@ -129,7 +129,7 @@ export const products: Product[] = [
     basePrice: 100,
     description: "Chewy golden cookies loaded with chocolate chunks.",
     sizes: [{ label: "Pack of 4", priceDelta: 0 }, { label: "Pack of 10", priceDelta: 210 }],
-    image: "https://placehold.co/600x600/FFE6D1/B07B52?text=Choco+Chip",
+    image: "https://images.unsplash.com/photo-1532499016263-f2c3e89de9cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5MzU3fDB8MXxzZWFyY2h8MXx8Y2hvY29sYXRlJTIwY2hpcCUyMGNvb2tpZXN8ZW58MHwyfHx8MTc5NjA2MzA0OXww&ixlib=rb-4.1.0&q=80&w=1080",
   },
   {
     id: "cookie-honeybun-shortbread",
@@ -139,7 +139,7 @@ export const products: Product[] = [
     description: "Cute little bun-shaped vanilla cookies with a heart stamp on top!",
     bestseller: true,
     sizes: [{ label: "Pack of 6", priceDelta: 0 }, { label: "Pack of 12", priceDelta: 200 }],
-    image: "https://placehold.co/600x600/FFE4EC/FF9EB5?text=honeybun+Shortbread",
+    image: "https://images.unsplash.com/photo-1610839872428-20b646b8879d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5MzU3fDB8MXxzZWFyY2h8MXx8c2hvcnRicmVhZCUyMGNvb2tpZXN8ZW58MHwyfHx8MTc5NjA2MzA1MHww&ixlib=rb-4.1.0&q=80&w=1080",
   },
 
   // ---------- ICE-CREAM ----------
@@ -150,7 +150,7 @@ export const products: Product[] = [
     basePrice: 260,
     description: "Creamy strawberry ice cream with ribbons of real fruit.",
     sizes: [{ label: "250 ml", priceDelta: 0 }, { label: "500 ml", priceDelta: 180 }],
-    image: "https://placehold.co/600x600/FFE4EC/FF9EB5?text=Strawberry+Swirl",
+    image: "https://images.unsplash.com/photo-1625944526412-89403327825d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5MzU3fDB8MXxzZWFyY2h8MXx8c3RyYXdiZXJyeSUyMGljZSUyMGNyZWFtfGVufDB8Mnx8fDE3OTYwNjMwNTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
   },
   {
     id: "ice-vanilla-bean",
@@ -160,7 +160,7 @@ export const products: Product[] = [
     description: "Slow-churned vanilla speckled with real bean seeds.",
     bestseller: true,
     sizes: [{ label: "250 ml", priceDelta: 0 }, { label: "500 ml", priceDelta: 170 }],
-    image: "https://placehold.co/600x600/FFF4E6/F7C59F?text=Vanilla+Bean",
+    image: "https://images.unsplash.com/photo-1689076758310-92b693fe6b8b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5MzU3fDB8MXxzZWFyY2h8MXx8dmFuaWxsYSUyMGljZSUyMGNyZWFtJTIwc2Nvb3B8ZW58MHwyfHx8MTc5NjA2MzA1M3ww&ixlib=rb-4.1.0&q=80&w=1080",
   },
   {
     id: "ice-peach-sorbet",
@@ -169,7 +169,7 @@ export const products: Product[] = [
     basePrice: 250,
     description: "Light, dairy-free peach sorbet — refreshing and fruity.",
     sizes: [{ label: "250 ml", priceDelta: 0 }, { label: "500 ml", priceDelta: 175 }],
-    image: "https://placehold.co/600x600/FFE0C7/FFB088?text=Peach+Sorbet",
+    image: "https://images.unsplash.com/photo-1642372849486-f88b963cb734?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5MzU3fDB8MXxzZWFyY2h8MXx8cGVhY2glMjBzb3JiZXR8ZW58MHwyfHx8MTc5NjA2MzA1NXww&ixlib=rb-4.1.0&q=80&w=1080",
   },
 
   // ---------- PASTRIES ----------
@@ -180,7 +180,7 @@ export const products: Product[] = [
     basePrice: 160,
     description: "Crisp choux shells filled with vanilla custard.",
     sizes: [{ label: "Pack of 3", priceDelta: 0 }, { label: "Pack of 6", priceDelta: 300 }],
-    image: "https://placehold.co/600x600/FFF4E6/F7C59F?text=Cream+Puffs",
+    image: "https://images.unsplash.com/photo-1613992258436-7d744cb20893?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5MzU3fDB8MXxzZWFyY2h8MXx8Y3JlYW0lMjBwdWZmcyUyMHBhc3RyeXxlbnwwfDJ8fHwxNzk2MDYzMDU2fDA&ixlib=rb-4.1.0&q=80&w=1080",
   },
   {
     id: "pastry-strawberry-tart",
@@ -190,7 +190,7 @@ export const products: Product[] = [
     description: "Buttery tart shell, vanilla cream, fresh strawberries.",
     bestseller: true,
     sizes: [{ label: "Single", priceDelta: 0 }, { label: "Box of 4", priceDelta: 640 }],
-    image: "https://placehold.co/600x600/FFE4EC/FF9EB5?text=Strawberry+Tart",
+    image: "https://images.unsplash.com/photo-1550081699-a334c0841596?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5MzU3fDB8MXxzZWFyY2h8MXx8c3RyYXdiZXJyeSUyMHRhcnR8ZW58MHwyfHx8MTc5NjA2MzA1OHww&ixlib=rb-4.1.0&q=80&w=1080",
   },
   {
     id: "pastry-peach-danish",
@@ -199,7 +199,7 @@ export const products: Product[] = [
     basePrice: 150,
     description: "Flaky danish with spiced peach and a vanilla glaze.",
     sizes: [{ label: "Single", priceDelta: 0 }, { label: "Box of 4", priceDelta: 540 }],
-    image: "https://placehold.co/600x600/FFE0C7/FFB088?text=Peach+Danish",
+    image: "https://images.unsplash.com/photo-1607614977056-4a23acb2ef10?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5MzU3fDB8MXxzZWFyY2h8MXx8cGVhY2glMjBkYW5pc2glMjBwYXN0cnl8ZW58MHwyfHx8MTc5NjA2MzA1OXww&ixlib=rb-4.1.0&q=80&w=1080",
   },
 ];
 
