@@ -18,8 +18,9 @@ const nunito = Nunito({
 });
 
 export const metadata: Metadata = {
-  title: "honeybun | Dreamy Handcrafted Bakery",
-  description: "Handcrafted cakes, cupcakes, cookies, ice cream & pastries. Every bite is a little piece of happiness.",
+  title: "honeybun — cakes, cupcakes & sweet treats",
+  description: "Soft, dreamy bakes delivered fresh. Cakes, cupcakes, cookies & more.",
+  icons: { icon: "/icon.svg" },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
